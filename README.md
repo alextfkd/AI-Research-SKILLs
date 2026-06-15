@@ -33,7 +33,7 @@
 | **Distributed Training** (6) | **Optimization** (6) | **Inference** (4) |
 | **Tokenization** (2) | **Data Processing** (2) | **Evaluation** (3) |
 | **Safety & Alignment** (4) | **Agents** (4) | **RAG** (5) |
-| **Multimodal** (7) | **Prompt Engineering** (4) | **MLOps** (3) |
+| **Multimodal** (7) | **Prompt Engineering** (4) | **MLOps** (4) |
 | **Observability** (2) | **Infrastructure** (3) | **Mech Interp** (4) |
 | **Emerging Techniques** (6) | **Agent-Native Research Artifact** (3) | |
 
@@ -160,7 +160,7 @@ Install skill categories directly using the **Claude Code CLI**:
 | Optimization | 6 | Flash Attention, bitsandbytes, GPTQ, AWQ, HQQ, GGUF |
 | Evaluation | 3 | lm-eval-harness, BigCode, NeMo Evaluator |
 | Inference | 4 | vLLM, TensorRT-LLM, llama.cpp, SGLang |
-| MLOps | 3 | W&B, MLflow, TensorBoard |
+| MLOps | 4 | W&B, MLflow, TensorBoard, Experiment Discipline |
 | Agents | 4 | LangChain, LlamaIndex, CrewAI, AutoGPT |
 | RAG | 5 | Chroma, FAISS, Pinecone, Qdrant, Sentence Transformers |
 | Prompt Eng | 4 | DSPy, Instructor, Guidance, Outlines |
@@ -279,10 +279,11 @@ Install skill categories directly using the **Claude Code CLI**:
 - **[Guidance](16-prompt-engineering/guidance/)** - Constrained generation with regex/grammars, Microsoft Research, 18k stars (485 lines + 3 refs)
 - **[Outlines](16-prompt-engineering/outlines/)** - Structured text with FSM, zero-overhead, 8k stars (601 lines + 3 refs)
 
-### 📊 MLOps (3 skills)
+### 📊 MLOps (4 skills)
 - **[Weights & Biases](13-mlops/weights-and-biases/)** - Experiment tracking, sweeps, artifacts, model registry (427 lines + 3 refs)
 - **[MLflow](13-mlops/mlflow/)** - Model registry, tracking, deployment, autologging (514 lines + 3 refs)
 - **[TensorBoard](13-mlops/tensorboard/)** - Visualization, profiling, embeddings, scalars/images (538 lines + 3 refs)
+- **[Experiment Discipline](13-mlops/experiment-discipline/)** - Pre-registration, one-variable control, anti-overfit validation (k-fold OOF), ensemble-via-decorrelation, the capacity-during-descent law; with a real VizWiz case study (SKILL + case study ref)
 
 ### 👁️ Observability (2 skills)
 - **[LangSmith](17-observability/langsmith/)** - LLM observability, tracing, evaluation, monitoring for AI apps (422 lines + 2 refs)
@@ -414,7 +415,7 @@ claude-ai-research-skills/
 ├── 10-optimization/             (6 skills ✓ - Flash Attention, bitsandbytes, GPTQ, AWQ, HQQ, GGUF)
 ├── 11-evaluation/               (3 skills ✓ - lm-evaluation-harness, BigCode, NeMo Evaluator)
 ├── 12-inference-serving/        (4 skills ✓ - vLLM, TensorRT-LLM, llama.cpp, SGLang)
-├── 13-mlops/                    (3 skills ✓ - Weights & Biases, MLflow, TensorBoard)
+├── 13-mlops/                    (4 skills ✓ - Weights & Biases, MLflow, TensorBoard, Experiment Discipline)
 ├── 14-agents/                   (4 skills ✓ - LangChain, LlamaIndex, CrewAI, AutoGPT)
 ├── 15-rag/                      (5 skills ✓ - Chroma, FAISS, Sentence Transformers, Pinecone, Qdrant)
 ├── 16-prompt-engineering/       (4 skills ✓ - DSPy, Instructor, Guidance, Outlines)
